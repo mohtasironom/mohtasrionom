@@ -5,8 +5,7 @@
 ![](https://komarev.com/ghpvc/?username=mohtasironom&color=brightgreen)
 
 
-[![wakatime](https://wakatime.com/badge/user/83ec1789-6de8-43ce-9e75-6d878b00cbc3.svg)](https://wakatime.com/@83ec1789-6de8-43ce-9e75-6d878b00cbc3)
-
+[![wakatime](https://wakatime.com/badge/user/c1ae4c96-053b-48ab-8789-04ceccf1cb84.svg)](https://wakatime.com/@c1ae4c96-053b-48ab-8789-04ceccf1cb84)
 [![committers.top badge](https://user-badge.committers.top/china/mohtasironom.svg)](https://user-badge.committers.top/china/mohtasironom)
 
 <!--  [![committers.top badge](https://user-badge.committers.top/bangladesh_public/rejwar.svg)](https://user-badge.committers.top/bangladesh_public/rejwar) -->
